@@ -260,6 +260,24 @@ _STRINGS: dict[str, dict[str, str]] = {
         "fr": "Échec de la commande {op}.",
         "en": "Command {op} failed.",
     },
+    "err_xcb_library_missing": {
+        "fr": (
+            "Il manque une bibliothèque système pour afficher les fenêtres "
+            "sous X11 : {lib}\n"
+            "Installez-la puis relancez mtools-gui :\n"
+            "  Debian / Ubuntu / Linux Mint : sudo apt install {deb}\n"
+            "  Fedora : sudo dnf install /usr/lib64/{lib}\n"
+            "  Arch Linux : pacman -F {lib} (donne le paquet à installer)"
+        ),
+        "en": (
+            "A system library needed to show windows under X11 is missing: "
+            "{lib}\n"
+            "Install it, then start mtools-gui again:\n"
+            "  Debian / Ubuntu / Linux Mint: sudo apt install {deb}\n"
+            "  Fedora: sudo dnf install /usr/lib64/{lib}\n"
+            "  Arch Linux: pacman -F {lib} (tells which package to install)"
+        ),
+    },
     "err_pkexec_not_found": {
         "fr": "pkexec introuvable sur ce système.",
         "en": "pkexec not found on this system.",

@@ -170,6 +170,14 @@ MTOOLS_GUI_LANG=en mtools-gui
     [official mtools downloads](https://www.gnu.org/software/mtools/).
 - `polkit`/`pkexec` (present by default on most modern desktop
   distributions).
+- For a pipx install under X11: `libxcb-cursor`, which Qt needs since 6.5
+  and which some distributions (Linux Mint, Ubuntu, Debian...) don't
+  install by default (a fresh Linux Mint, for instance). Without it, Qt
+  can't open a window; mtools-gui then says which library is missing and
+  the command to install it, and stops.
+  - Debian/Ubuntu/Linux Mint: `apt install libxcb-cursor0`
+  - Fedora: `dnf install xcb-util-cursor`
+  - Arch Linux: `pacman -S xcb-util-cursor`
 - `lsblk` (util-linux, present by default).
 
 ## Security

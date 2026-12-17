@@ -7,6 +7,16 @@ this project follows [Semantic Versioning](https://semver.org/).
 Versions before this file existed (0.1.0 - 0.4.1) were reconstructed
 from the git history.
 
+## [Unreleased]
+
+### Fixed
+
+- Starting on a desktop where a system library needed by Qt's X11
+  plugin is missing - typically `libxcb-cursor0` on a fresh Linux Mint
+  or Ubuntu, needed since Qt 6.5 - no longer ends in a core dump with
+  Qt's misleading "could not load the Qt platform plugin xcb": the app
+  names the missing library, gives the command to install it, and exits.
+
 ## [1.0.0] - 2026-11-14
 
 ### Security
